@@ -6,13 +6,13 @@ class BuildkiteAgentAT4 < Formula
   homepage "https://buildkite.com/docs/agent"
 
   stable do
-    version "4.21.0"
+    version "4.22.0"
     if Hardware::CPU.arm?
-      url     "https://github.com/buildkite/agent/releases/download/v4.21.0/buildkite-agent-darwin-arm64-4.21.0.tar.gz"
-      sha256  "b3c4b0332f028bbba61523cc6abbc7bef0a6b3130f81171fdf88463690297715"
+      url     "https://github.com/buildkite/agent/releases/download/v4.22.0/buildkite-agent-darwin-arm64-4.22.0.tar.gz"
+      sha256  "9e0631780b5cfaddbdf41bfe9ca31a7c3d80caa3ee0e2052b50d93b2a1e0ced7"
     else
-      url     "https://github.com/buildkite/agent/releases/download/v4.21.0/buildkite-agent-darwin-amd64-4.21.0.tar.gz"
-      sha256  "cdbcbe33fee80e8c7db7fc1ac09f186b1108fc8e13359e7a7a1aca8b792db991"
+      url     "https://github.com/buildkite/agent/releases/download/v4.22.0/buildkite-agent-darwin-amd64-4.22.0.tar.gz"
+      sha256  "0474c6cdb5abe6e510bf7309805858fe889cf52531a5bb5e0f6ab859f421cbd0"
     end
   end
 

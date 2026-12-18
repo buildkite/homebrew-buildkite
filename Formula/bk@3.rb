@@ -5,21 +5,21 @@
 class BkAT3 < Formula
   desc "Work with Buildkite from the command-line"
   homepage "https://github.com/buildkite/cli"
-  version "3.77.0"
+  version "3.78.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/buildkite/cli/releases/download/v3.77.0/bk_3.77.0_macOS_amd64.zip"
-      sha256 "90f69f97aac0621ef64abb5f54c772cd3bd21cfc33e83c5c956a6df2e89e50da"
+      url "https://github.com/buildkite/cli/releases/download/v3.78.0/bk_3.78.0_macOS_amd64.zip"
+      sha256 "cd48e028df40ad660d9c97c7451d02f7509464c1707ed04151f720708984e682"
 
       define_method(:install) do
         bin.install "bk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/buildkite/cli/releases/download/v3.77.0/bk_3.77.0_macOS_arm64.zip"
-      sha256 "82667fc32a802c6f0b08d01885a3aa3c669fafe7f8fc080123c0e15f1e310e37"
+      url "https://github.com/buildkite/cli/releases/download/v3.78.0/bk_3.78.0_macOS_arm64.zip"
+      sha256 "6d5a8afc3929d960acc2621e4bc088764602b7e59b629d4fde4af8559911bc98"
 
       define_method(:install) do
         bin.install "bk"
@@ -29,15 +29,15 @@ class BkAT3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/buildkite/cli/releases/download/v3.77.0/bk_3.77.0_linux_amd64.tar.gz"
-      sha256 "4258a4a677f34ed4ffb5ba2d1185a0044abf3acbfc6b16acdee159f20dd7cf18"
+      url "https://github.com/buildkite/cli/releases/download/v3.78.0/bk_3.78.0_linux_amd64.tar.gz"
+      sha256 "6e0f9786dada920d323900b4744e371262a03b437211b12679a48f165978552c"
       define_method(:install) do
         bin.install "bk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/buildkite/cli/releases/download/v3.77.0/bk_3.77.0_linux_arm64.tar.gz"
-      sha256 "8d7ab93c62da0178204a747e10316efc3ff149a1b2e2508130e8e6ac88464b84"
+      url "https://github.com/buildkite/cli/releases/download/v3.78.0/bk_3.78.0_linux_arm64.tar.gz"
+      sha256 "13aef6edf9e6387dc2d7e7c526bd6c1603a5c7d9d80d3bc56fb4ea0b54be405b"
       define_method(:install) do
         bin.install "bk"
       end
